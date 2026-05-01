@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+streamlit
+
+#python -m venv envinorment_name
+#.envinorment_name\Scripts\activate
